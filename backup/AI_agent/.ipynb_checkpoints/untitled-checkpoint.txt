@@ -1,0 +1,16 @@
+data----pip install pandas faker pillow
+python generate_data.py
+
+pip install plotly
+
+
+56
+100
+
+
+streamlit run app.py \
+  --server.enableCORS false \
+  --server.enableXsrfProtection false
+
+
+

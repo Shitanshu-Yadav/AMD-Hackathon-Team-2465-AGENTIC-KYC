@@ -1,0 +1,19 @@
+data----pip install pandas faker pillow
+python generate_data.py
+
+pip install plotly
+
+python -m pip install --ignore-installed blinker streamlit
+
+
+pip install streamlit pandas numpy rapidfuzz
+56
+100
+
+
+streamlit run app.py \
+  --server.enableCORS false \
+  --server.enableXsrfProtection false
+
+
+

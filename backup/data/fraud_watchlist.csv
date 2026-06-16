@@ -1,0 +1,11 @@
+customer_id,risk_reason
+F1,Money Laundering
+F2,Identity Fraud
+F3,Money Laundering
+F4,Sanction Match
+F5,Sanction Match
+F6,Sanction Match
+F7,Identity Fraud
+F8,Money Laundering
+F9,Identity Fraud
+F10,Sanction Match
