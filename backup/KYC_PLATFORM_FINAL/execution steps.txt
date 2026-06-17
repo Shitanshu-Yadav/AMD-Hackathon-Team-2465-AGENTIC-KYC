@@ -1,0 +1,47 @@
+huggingface-cli download Qwen/Qwen3-8B
+ls ~/.cache/huggingface/hub
+
+run on another terminal
+
+python -m vllm.entrypoints.openai.api_server \
+  --model Qwen/Qwen3-8B \
+  --host 0.0.0.0 \
+  --port 8000 \
+  
+
+
+---------------------------------------------------------then run this---------------------------------------------
+
+
+#faker -------------pip install faker pillow pandas
+
+data genration-----------------python generate_data.py   verify---------ls data
+
+python test_agents.py
+
+#pip install langgraph
+
+python test_graph.py
+
+#pip install plotly
+
+#pip install openai
+
+#python -m pip install --ignore-installed blinker streamlit
+
+
+pip install streamlit pandas numpy rapidfuzz
+87-----high risk------fradualt ------rejected+sanctioned
+17-----high risk---sanctioned-----rejected
+88-----high------fraudulat score-------human reveiw
+14-----low------high fradulat score---human review
+78-----risk------Medium-----Approved
+13-----low-----approved
+
+
+
+
+
+streamlit run app.py \
+  --server.enableCORS false \
+  --server.enableXsrfProtection false
